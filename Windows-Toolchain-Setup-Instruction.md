@@ -3,3 +3,33 @@ Our toolchain setup script is written in POSIX shell script and requires a set o
 # Cygwin
 
 Since Cygwin doesn't bundle full featured package manager, you are better off to install a third party one ([apt-cyg](https://github.com/transcode-open/apt-cyg)) for convenience.
+
+## Install apt-cyg Package Manager
+
+First, use the official Cywgin installer to instal `lynx`. Then open a Cygwin terminal and run
+
+```
+lynx -source rawgit.com/transcode-open/apt-cyg/master/apt-cyg > apt-cyg
+install apt-cyg /bin
+```
+
+Now you can use `apt-cyg` in a similar way to `apt-get`.
+
+## Install UNIX Utilities
+
+Now we can easily install the UNIX utilities through `apt-cyg install`.
+
+```
+apt-cyg install wget curl unzip make git
+```
+
+## Setup Toolchain
+
+Now you are ready to setup the toolchain. Use a Cygwin terminal in **Administrator** privilege.
+
+```
+git clone https://github.com/rixtox/msp430-boilerplate.git
+cd msp430-boilerplate
+./setup_toolchain.sh
+```
+
