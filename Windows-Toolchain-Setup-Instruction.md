@@ -4,7 +4,7 @@ Our toolchain setup script is written in POSIX shell script and requires a set o
 
 Follow [the official instruction](https://msys2.github.io/) to install MSYS2 and update bundled packages. Then inside a MSYS2 terminal, run the following
 
-```
+```bash
 pacman -S curl unzip make git
 git clone https://github.com/rixtox/msp430-boilerplate.git
 cd msp430-boilerplate
@@ -19,7 +19,7 @@ Since Cygwin doesn't bundle full featured package manager, you are better off to
 
 First, use the official Cywgin installer to instal `lynx`. Then open a Cygwin terminal and run
 
-```
+```bash
 lynx -source rawgit.com/transcode-open/apt-cyg/master/apt-cyg > apt-cyg
 install apt-cyg /bin
 ```
@@ -30,7 +30,7 @@ Now you can use `apt-cyg` in a similar way to `apt-get`.
 
 Now we can easily install the UNIX utilities through `apt-cyg install`.
 
-```
+```bash
 apt-cyg install wget curl unzip make git
 ```
 
@@ -38,7 +38,7 @@ apt-cyg install wget curl unzip make git
 
 Now you are ready to setup the toolchain. Use a Cygwin terminal in **Administrator** privilege.
 
-```
+```bash
 git clone https://github.com/rixtox/msp430-boilerplate.git
 cd msp430-boilerplate
 ./setup_toolchain.sh
