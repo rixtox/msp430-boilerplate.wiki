@@ -2,7 +2,7 @@ Our toolchain setup script is written in POSIX shell script and requires a set o
 
 # MSYS2
 
-Follow [the official instruction](https://msys2.github.io/) to install MSYS2 and update bundled packages. Then inside a MSYS2 terminal, run the following
+Follow [the official instruction](https://msys2.github.io/) to install MSYS2 and update bundled packages. Then inside a MSYS2 terminal in **Administrator** privilege, run the following
 
 ```bash
 pacman -S curl unzip make git
