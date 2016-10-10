@@ -5,7 +5,7 @@ Our toolchain setup script is written in POSIX shell script and requires a set o
 Follow [the official instruction](https://msys2.github.io/) to install MSYS2 and update bundled packages. Then inside a MSYS2 terminal in **Administrator** privilege, run the following
 
 ```bash
-pacman -S curl unzip make git
+pacman -S tar curl unzip make git
 git clone https://github.com/rixtox/msp430-boilerplate.git
 cd msp430-boilerplate
 ./setup_toolchain.sh
@@ -31,7 +31,7 @@ Now you can use `apt-cyg` in a similar way to `apt-get`.
 Now we can easily install the UNIX utilities through `apt-cyg install`.
 
 ```bash
-apt-cyg install wget curl unzip make git
+apt-cyg install wget tar curl unzip make git
 ```
 
 ## Setup Toolchain
